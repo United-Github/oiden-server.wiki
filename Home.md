@@ -22,7 +22,7 @@ PRIMARY KEY (id)) COMMENT = 'ユーザのデバイス情報';
 CREATE TABLE koko
 (id       INT UNSIGNED AUTO_INCREMENT COMMENT 'id',
  user_id           INT      NOT     NULL COMMENT 'ユーザID',
- location-lati     decimal  NOT     NULL COMMENT '緯度', -- INTじゃないよ
+ location-lati     decimal  NOT     NULL COMMENT '緯度',
  location-longi    decimal  NOT     NULL COMMENT '経度',
  content           TEXT     NOT     NULL COMMENT '本文',
  like              INT      DEFAULT 0    COMMENT 'いいね',
