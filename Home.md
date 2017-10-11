@@ -1,4 +1,5 @@
 # DB Structure
+``` sql
 -- User
 CREATE TABLE user
 (id                INT UNSIGNED AUTO_INCREMENT COMMENT 'id',
@@ -39,5 +40,6 @@ CREATE TABLE koko
  type              VARCHAR(5)   NOT NULL COMMENT 'タイプ',
  created           DATETIME DEFAULT NULL COMMENT '作成日',
  PRIMARY KEY (id)) COMMENT = 'ココ添付';
+```
 
 
